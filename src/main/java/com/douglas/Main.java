@@ -3,6 +3,9 @@ package com.douglas;
 import com.douglas.dao.CarroDAO;
 import com.douglas.entity.*;
 import jakarta.persistence.*;
+
+import java.util.ArrayList;
+
 import java.util.List;
 
 public class Main {
@@ -27,7 +30,7 @@ public class Main {
 
         // 3. Cria o Carro (ManyToOne com Marca)
         Carro corolla = new Carro("Corolla", 2024, 145000.0, toyota);
-        corolla.setAcessorios(List.of(arCondicionado, tetoSolar));  // ManyToMany
+        corolla.setAcessorios(new ArrayList<>(List.of(arCondicionado, tetoSolar)));// ManyToMany
         carroDAO.salvar(corolla);
 
         // 4. Cria a FichaTecnica (OneToOne com Carro)

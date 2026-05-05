@@ -1,9 +1,11 @@
-package com.douglas.dao;
+package br.com.douglas.dao; 
 
 
-import com.tutor.entity.Carro;
-import jakarta.persistence.EntityManager;
 import java.util.List;
+
+import com.douglas.entity.Carro;
+
+import jakarta.persistence.EntityManager;
 
 public class CarroDAO {
 
